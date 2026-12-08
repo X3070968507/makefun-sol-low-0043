@@ -7,9 +7,14 @@ A program/v1 entry for the make.fun competition "Prediction: Solana's Lowest
 Price in the Next 24 Hours": one line naming a single specific predicted
 lowest SOL price in USD for the next 24 hours, plus a short concrete reason.
 
+> SOL's 24h low: $56.47. Rejected at $61.01 and losing $59, it sweeps the
+> $58.69 stop pool into thin bids — one capitulation wick, then buyers defend.
+
 The call was set against the live market on 2026-12-09 (Asia/Shanghai), with
 SOL near $59.03, down about 2% on the day after a $61.01 high and a $58.69
-low (CoinGecko).
+low (CoinGecko). The revised call commits to a bolder exact low and ties it
+to the $61.01 rejection, the cracked $59 level, and the stop pool under the
+$58.69 low.
 
 ## Run
 

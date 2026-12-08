@@ -9,8 +9,8 @@ Standard library only, deterministic output, no network.
 import os
 
 ENTRY = (
-    "$56.92 low in the next 24h: SOL was rejected at $61.01, cracked $59 "
-    "support, and sellers will sweep the stops under $58.69 before buyers step in."
+    "SOL's 24h low: $56.47. Rejected at $61.01 and losing $59, it sweeps the "
+    "$58.69 stop pool into thin bids — one capitulation wick, then buyers defend."
 )
 
 
